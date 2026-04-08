@@ -1472,7 +1472,7 @@ export async function processJsonDataAsync(
     
     // Build metadata
     const metadata: Metadata = {
-      market_name: 'Potassium Amyl Xanthate (PAX) Market',
+      market_name: 'XANTHATES MARKET FOR GOLD MINING APPLICATIONS (INCLUDING PAX AND SIBX)',
       market_type: 'Market Analysis',
       industry: 'Chemicals & Materials',
       years: allYears,

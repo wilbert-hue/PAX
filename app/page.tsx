@@ -212,7 +212,7 @@ export default function DashboardPage() {
                 Coherent Dashboard
               </h1>
               <h2 className="text-sm text-black">
-                {dashboardName || 'Potassium Amyl Xanthate (PAX) Assessment'}
+                {dashboardName || 'XANTHATES MARKET FOR GOLD MINING APPLICATIONS (INCLUDING PAX AND SIBX)'}
               </h2>
             </div>
           </div>
